@@ -24,10 +24,15 @@
   <link rel="icon" type="image/png" href="indiandremwedding logo .png">
   
   <!-- Font Awesome 6 CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="preload" as="image" href="services-images/Hero_Widescreen.webp?v=3" fetchpriority="high">
 
 </head>
 <body>
@@ -55,7 +60,7 @@
   <header class="header" id="site-header">
     <div class="container">
       <a href="index.html" class="logo">
-        <img src="indiandremwedding logo .png" alt="Indians Dream Wedding Logo">
+        <img src="indiandremwedding logo .png?v=2" alt="Indians Dream Wedding Logo">
       </a>
       
       <nav class="nav-links" id="main-nav">
@@ -80,11 +85,11 @@
   <!-- ========== HERO SECTION - Grand Royal Entry ========== -->
   <section class="hero" id="hero-section">
     <div class="hero-bg">
-      <video autoplay loop muted playsinline poster="services-images/Hero_Widescreen.webp?v=2" fetchpriority="high">
+      <video autoplay loop muted playsinline preload="metadata" poster="services-images/Hero_Widescreen.webp?v=3">
         <!-- Desktop/Tablet Version -->
-        <source src="services-images/hero-video-desktop.mp4?v=5" media="(min-width: 768px)" type="video/mp4">
+        <source src="services-images/hero-video-desktop.mp4?v=6" media="(min-width: 768px)" type="video/mp4">
         <!-- Mobile Version -->
-        <source src="services-images/hero-video-mobile.mp4?v=6" type="video/mp4">
+        <source src="services-images/hero-video-mobile.mp4?v=7" type="video/mp4">
         Your browser does not support the video tag.
       </video>
     </div>
@@ -141,7 +146,7 @@
           <!-- Brand 1: Mandap Wale -->
           <div class="brand-card">
             <div class="brand-logo-container">
-              <img src="rajwadi-assets/mandap-wale-logo.jpeg" alt="Mandap Wale Logo" class="brand-logo-img">
+              <img src="rajwadi-assets/mandap-wale-logo.jpeg?v=2" alt="Mandap Wale Logo" class="brand-logo-img" loading="lazy" decoding="async">
             </div>
             <div class="brand-info">
               <h4>Mandap Wale</h4>
@@ -161,7 +166,7 @@
           <!-- Brand 2: Manbhavak Events -->
           <div class="brand-card">
             <div class="brand-logo-container">
-              <img src="rajwadi-assets/manbhavak-events-logo.png" alt="Manbhavak Events Logo" class="brand-logo-img">
+              <img src="rajwadi-assets/manbhavak-events-logo.webp?v=2" alt="Manbhavak Events Logo" class="brand-logo-img" loading="lazy" decoding="async">
             </div>
             <div class="brand-info">
               <h4>Manbhavak Events</h4>
@@ -196,7 +201,7 @@
         <div class="service-card animate-on-scroll" style="animation-delay: 0.05s;">
           <div class="card-image">
             <picture>
-              <img class="pos-center" src="services-images/vaidik-lagna-geet.jpg?v=4" alt="Royal Wedding Mandap and Stage Decoration" loading="lazy" width="1200" height="1200">
+              <img decoding="async" class="pos-center" src="services-images/vaidik-lagna-geet.jpg?v=4" alt="Royal Wedding Mandap and Stage Decoration" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -211,7 +216,7 @@
           <div class="card-image">
             <picture>
               <source srcset="services-images/engagement.jpeg?v=4" type="image/jpeg">
-              <img class="pos-center" src="services-images/engagement.jpg?v=4" alt="Premium Engagement Stage Decoration" loading="lazy" width="1200" height="1200">
+              <img decoding="async" class="pos-center" src="services-images/engagement.jpg?v=4" alt="Premium Engagement Stage Decoration" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -225,7 +230,7 @@
         <div class="service-card animate-on-scroll" style="animation-delay: 0.15s;">
           <div class="card-image">
             <picture>
-              <img src="services-images/reception.jpg?v=4" alt="Luxury Grand Reception Stage Backdrop" loading="lazy" width="1200" height="1200">
+              <img decoding="async" src="services-images/reception.jpg?v=4" alt="Luxury Grand Reception Stage Backdrop" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -240,7 +245,7 @@
           <div class="card-image">
             <picture>
               <source srcset="services-images/haldi.jpeg?v=4" type="image/jpeg">
-              <img class="pos-center" src="services-images/haldi.jpg?v=4" alt="Vibrant Haldi Ceremony Setup" loading="lazy" width="1200" height="1200">
+              <img decoding="async" class="pos-center" src="services-images/haldi.jpg?v=4" alt="Vibrant Haldi Ceremony Setup" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -255,7 +260,7 @@
           <div class="card-image">
             <picture>
               <source srcset="services-images/carnival.jpeg?v=4" type="image/jpeg">
-              <img class="pos-center" src="services-images/carnival.jpg?v=4" alt="Colorful Carnival Theme Setup" loading="lazy" width="1200" height="1200">
+              <img decoding="async" class="pos-center" src="services-images/carnival.jpg?v=4" alt="Colorful Carnival Theme Setup" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -270,7 +275,7 @@
           <div class="card-image">
             <picture>
               <source srcset="services-images/baby-shower-decor.webp?v=4" type="image/webp">
-              <img src="services-images/baby-shower-decor.jpg?v=4" alt="Enchanting Baby Shower Decoration" loading="lazy" width="1200" height="1200">
+              <img decoding="async" src="services-images/baby-shower-decor.jpg?v=4" alt="Enchanting Baby Shower Decoration" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -284,7 +289,7 @@
         <div class="service-card animate-on-scroll" style="animation-delay: 0.35s;">
           <div class="card-image">
             <picture>
-              <img class="pos-center" src="services-images/bride-groom-entry.jpg?v=4" alt="Grand Royal Bride and Groom Entry Setup" loading="lazy" width="1200" height="1200">
+              <img decoding="async" class="pos-center" src="services-images/bride-groom-entry.jpg?v=4" alt="Grand Royal Bride and Groom Entry Setup" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -298,7 +303,7 @@
         <div class="service-card animate-on-scroll" style="animation-delay: 0.40s;">
           <div class="card-image">
             <picture>
-              <img src="services-images/birthday-celebration.jpg?v=4" alt="Premium Theme Birthday Celebration" loading="lazy" width="1200" height="1200">
+              <img decoding="async" src="services-images/birthday-celebration.jpg?v=4" alt="Premium Theme Birthday Celebration" loading="lazy" width="1200" height="1200">
             </picture>
           </div>
           <div class="card-body">
@@ -322,7 +327,7 @@
         <div class="about-image animate-on-scroll">
           <picture>
             <source srcset="services-images/wedding-decoration-surat-43.webp?v=2" type="image/webp">
-            <img src="services-images/wedding-decoration-surat-43.jpg?v=2" alt="Indians Dream Wedding Royal Decoration Setup" loading="lazy" width="1200" height="1200">
+            <img decoding="async" src="services-images/wedding-decoration-surat-43.jpg?v=2" alt="Indians Dream Wedding Royal Decoration Setup" loading="lazy" width="1200" height="1200">
           </picture>
         </div>
         <div class="about-content animate-on-scroll">
@@ -363,7 +368,7 @@
         <div class="gallery-item" data-category="wedding">
           <picture>
             <source srcset="services-images/wedding-decoration-surat-02.webp?v=2" type="image/webp">
-            <img src="services-images/wedding-decoration-surat-02.jpg?v=2" alt="Royal Wedding Setup in Surat" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/wedding-decoration-surat-02.jpg?v=2" alt="Royal Wedding Setup in Surat" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Royal Wedding Setup</span>
@@ -374,7 +379,7 @@
         <div class="gallery-item" data-category="reception">
           <picture>
             <source srcset="services-images/reception-decoration-surat-02.webp?v=2" type="image/webp">
-            <img src="services-images/reception-decoration-surat-02.jpg?v=2" alt="Grand Reception Stage in Surat" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/reception-decoration-surat-02.jpg?v=2" alt="Grand Reception Stage in Surat" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Grand Reception Stage</span>
@@ -385,7 +390,7 @@
         <div class="gallery-item" data-category="haldi">
           <picture>
             <source srcset="services-images/haldi-decoration-surat-02.webp?v=2" type="image/webp">
-            <img src="services-images/haldi-decoration-surat-02.jpg?v=2" alt="Vibrant Haldi Ceremony" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/haldi-decoration-surat-02.jpg?v=2" alt="Vibrant Haldi Ceremony" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Vibrant Haldi Ceremony</span>
@@ -396,7 +401,7 @@
         <div class="gallery-item" data-category="wedding">
           <picture>
             <source srcset="services-images/bride-entry-surat-01.webp?v=2" type="image/webp">
-            <img src="services-images/bride-entry-surat-01.jpg?v=2" alt="Royal Bride Entry" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/bride-entry-surat-01.jpg?v=2" alt="Royal Bride Entry" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Royal Bride Entry</span>
@@ -407,7 +412,7 @@
         <div class="gallery-item" data-category="wedding">
           <picture>
             <source srcset="services-images/wedding-decoration-surat-06.webp?v=2" type="image/webp">
-            <img src="services-images/wedding-decoration-surat-06.jpg?v=2" alt="Elegant Mandap Decor in Surat" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/wedding-decoration-surat-06.jpg?v=2" alt="Elegant Mandap Decor in Surat" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Elegant Mandap Decor</span>
@@ -418,7 +423,7 @@
         <div class="gallery-item" data-category="engagement">
           <picture>
             <source srcset="services-images/engagement-decoration-surat-04.webp?v=2" type="image/webp">
-            <img src="services-images/engagement-decoration-surat-04.jpg?v=2" alt="Premium Engagement Stage" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/engagement-decoration-surat-04.jpg?v=2" alt="Premium Engagement Stage" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Premium Engagement Stage</span>
@@ -429,7 +434,7 @@
         <div class="gallery-item" data-category="varmala">
           <picture>
             <source srcset="services-images/varmala-decoration-surat-11.webp?v=2" type="image/webp">
-            <img src="services-images/varmala-decoration-surat-11.jpg?v=2" alt="Grand Varmala Setup in Surat" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/varmala-decoration-surat-11.jpg?v=2" alt="Grand Varmala Setup in Surat" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Grand Varmala Setup</span>
@@ -440,7 +445,7 @@
         <div class="gallery-item" data-category="reception">
           <picture>
             <source srcset="services-images/reception-decoration-surat-05.webp?v=2" type="image/webp">
-            <img src="services-images/reception-decoration-surat-05.jpg?v=2" alt="Luxury Stage Backdrop" loading="lazy" width="600" height="600">
+            <img decoding="async" src="services-images/reception-decoration-surat-05.jpg?v=2" alt="Luxury Stage Backdrop" loading="lazy" width="600" height="600">
           </picture>
           <div class="gallery-overlay">
             <span>Luxury Stage Backdrop</span>
@@ -762,7 +767,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col footer-about">
-          <img src="indiandremwedding logo .png" alt="Indians Dream Wedding" class="footer-logo">
+          <img src="indiandremwedding logo .png?v=2" alt="Indians Dream Wedding" class="footer-logo" loading="lazy" decoding="async">
           <p>Full-service event planning and production, from intimate gatherings to grand celebrations. We create unforgettable experiences through seamless execution, stunning design, and impeccable service.</p>
           <div class="footer-social">
             <a href="https://www.instagram.com/indiansdreamwedding?igsh=MWozNWxxNHUxbGh0bw==" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
@@ -834,12 +839,12 @@
 
   <!-- Lightbox -->
   <div class="lightbox">
-    <img src="" alt="Gallery Preview" loading="lazy">
+    <img decoding="async" src="" alt="Gallery Preview" loading="lazy">
     <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
   </div>
 
   <!-- Custom Scripts -->
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2" defer></script>
 </body>
 </html>
 
